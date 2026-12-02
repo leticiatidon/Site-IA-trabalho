@@ -1,0 +1,214 @@
+/* Variáveis de Cores Harmônicas */
+:root {
+    --bg-principal: #f0f4f8;
+    --bg-card: #ffffff;
+    --texto-principal: #1e293b;
+    --texto-secundario: #475569;
+    --cor-primaria: #1d4ed8;
+    --cor-primaria-escura: #1e3a8a;
+    --cor-destaque: #0ea5e9;
+    --borda-suave: #cbd5e1;
+    --sombra: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+/* Tema Escuro (Ativado via JavaScript) */
+body.dark-mode {
+    --bg-principal: #0f172a;
+    --bg-card: #1e293b;
+    --texto-principal: #f1f5f9;
+    --texto-secundario: #94a3b8;
+    --cor-primaria: #3b82f6;
+    --cor-primaria-escura: #172554;
+    --cor-destaque: #38bdf8;
+    --borda-suave: #334155;
+    --sombra: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-principal);
+    color: var(--texto-principal);
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, var(--cor-primaria-escura), var(--cor-primaria));
+    color: #ffffff;
+    padding: 35px 0;
+    margin-bottom: 30px;
+    box-shadow: var(--sombra);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 1.9rem;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    font-size: 1.05rem;
+    color: #dbeafe;
+}
+
+#btn-tema {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+#btn-tema:hover {
+    background-color: rgba(255, 255, 255, 0.28);
+}
+
+/* Seções e Cards */
+section {
+    margin-bottom: 30px;
+}
+
+.card {
+    background-color: var(--bg-card);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borda-suave);
+}
+
+h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 15px;
+    font-size: 1.45rem;
+}
+
+h3 {
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+}
+
+p {
+    margin-bottom: 15px;
+    color: var(--texto-secundario);
+}
+
+/* Imagem Ilustrativa */
+.imagem-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.imagem-container img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid var(--borda-suave);
+}
+
+.legenda {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.88rem;
+    color: var(--texto-secundario);
+    font-style: italic;
+}
+
+/* Grid Comparativo */
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.destaque-oportunidade {
+    border-top: 5px solid #10b981;
+}
+
+.destaque-ameaca {
+    border-top: 5px solid #f59e0b;
+}
+
+ul {
+    padding-left: 20px;
+    color: var(--texto-secundario);
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Área Interativa (JavaScript) */
+.botoes-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.btn-hab {
+    padding: 10px 16px;
+    border: 2px solid var(--cor-primaria);
+    background-color: transparent;
+    color: var(--cor-primaria);
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-hab:hover,
+.btn-hab.ativo {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+}
+
+.resposta-box {
+    background-color: var(--bg-principal);
+    padding: 18px;
+    border-left: 4px solid var(--cor-destaque);
+    border-radius: 6px;
+    color: var(--texto-principal);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-primaria-escura);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.footer-detalhe {
+    font-size: 0.85rem;
+    color: #bfdbfe;
+}
